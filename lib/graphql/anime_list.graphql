@@ -1,0 +1,19 @@
+query AnimeList($page: Int!) {
+    Page(page: $page, perPage: 10) {
+        pageInfo {
+            hasNextPage
+        }
+        media(
+            type: ANIME
+            format: TV
+        ) {
+            id
+            title {
+                romaji
+                native
+            }
+            bannerImage
+            genres
+        }
+    }
+}

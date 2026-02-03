@@ -1,0 +1,12 @@
+targets:
+  $default:
+    builders:
+      graphql_codegen:
+        options:
+          schema: lib/graphql/schema.graphql
+          documents: lib/graphql/**/*.graphql
+          outputDirectory: "../gen"
+          separate_models: true
+          use_path_for_request_names: true
+          include_if_null: false
+          null_safety: true

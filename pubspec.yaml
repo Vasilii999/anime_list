@@ -1,0 +1,45 @@
+name: grafql
+description: "A new Flutter project."
+
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  get_it: ^9.2.0
+  flutter_bloc: ^9.0.0
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.9.0
+  graphql_flutter: ^5.2.1
+  graphql_codegen: ^3.0.0
+  cached_network_image: ^3.4.1
+  lottie: ^3.0.0
+  flutter_native_splash: ^2.4.7
+  flutter_launcher_icons: ^0.14.4
+  
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  json_serializable: ^6.6.1
+  freezed: ^3.2.3
+  flutter_gen_runner: ^5.8.0
+  build_runner: ^2.10.4
+  flutter_lints: ^6.0.0
+
+
+flutter:
+  assets:
+    - assets/animations/
+    - assets/icon/
+
+  
+  uses-material-design: true
