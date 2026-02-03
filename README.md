@@ -47,8 +47,8 @@ Flutter 3.38.1 Dart 3.10.0
 
 ---
 
+<img src="assets/screenshots/Screenshot1.png" width="300" />
+
 <img src="assets/screenshots/Screenshot2.png" width="300" />
-Тёмная тема
-<img src="assets/screenshots/Screenshot3.png" width="300" />
 
 <img src="assets/screenshots/gif1.gif" width="300" />
