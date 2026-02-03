@@ -39,6 +39,7 @@ dev_dependencies:
 flutter:
   assets:
     - assets/animations/
+    - assets/screenshots/
     - assets/icon/
 
   
